@@ -1,28 +1,32 @@
 <p align="center">
-  <img src="./goat-logo.png" width="120" alt="GOAT logo" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/goat-si/.github/main/profile/hero-dark.svg">
+    <img src="https://raw.githubusercontent.com/goat-si/.github/main/profile/hero-light.svg" width="100%" alt="GOAT 2. Bot-first coding agents, on every machine you own.">
+  </picture>
 </p>
-
-<h1 align="center">GOAT</h1>
 
 <p align="center">
-  One control surface for the coding agents on all your machines.<br/>
-  <a href="https://trygoat.ai">trygoat.ai</a> · <a href="https://github.com/goat-si/goat">Source</a> · <a href="https://github.com/goat-si/goat/releases">Releases</a>
+  <strong><a href="https://github.com/goat-si/goat">Explore GOAT 2</a></strong> ·
+  <a href="https://github.com/goat-si/goat2-releases/releases">Download Nightly</a> ·
+  <a href="https://trygoat.ai">Join the Stable 1.0 waitlist</a> ·
+  <a href="https://nightly.app.trygoat.ai">Web Nightly (restricted)</a>
 </p>
 
----
+[**GOAT 2**](https://github.com/goat-si/goat) is an open-source, bot-first Agentic Development Environment (ADE). Talk to a bot on your laptop, run a build on your Linux server and review the result on your phone. Worker threads stay folded under the conversation that started them.
 
-GOAT runs your existing **Claude Code, Codex, Cursor, Grok Build, OpenCode and Google Antigravity** setups, lets you review their changes, and keeps the work reachable from your laptop, cloud VMs and phone.
+Each machine runs a standalone Rust host with your own CLIs and logins. Use Codex, Claude Code, Cursor, OpenCode, ACP agents, Muse, Pi or OmO. [Pen 2](https://github.com/goat-si/goat/tree/goat2/pen) connects the machines with end-to-end encryption. Your provider credentials stay on the machine that runs the job.
 
-- **Global agent** that works across projects and threads
-- **SSH hosts as first-class environments**: GOAT ships its runtime to the host and follows threads there
-- **MCP server** with `goat_*` tools, so outside agents can drive GOAT
-- **Desktop, web and mobile** clients
+Nightly builds are available now for macOS, Windows and Linux. [Browse downloads](https://trygoat.ai/download/) or [install a headless server](https://github.com/goat-si/goat#headless-server).
 
-### Repositories
+| Get involved | Where to start |
+|---|---|
+| Use GOAT 2 | [Bots and threads](https://github.com/goat-si/goat/blob/goat2/docs/user-guides/bots-and-threads.md) · [Connect a machine](https://github.com/goat-si/goat/blob/goat2/docs/user-guides/connecting-computers.md) |
+| Build with us | [Source](https://github.com/goat-si/goat) · [Architecture](https://github.com/goat-si/goat#architecture) · [Contributing](https://github.com/goat-si/goat/blob/goat2/CONTRIBUTING.md) · [Issues](https://github.com/goat-si/goat/issues) |
+| Check a release | [Nightly builds](https://github.com/goat-si/goat2-releases/releases) · [Verification guide](https://github.com/goat-si/goat/blob/goat2/docs/RELEASE.md) |
 
-| Repo | What |
-| --- | --- |
-| [goat](https://github.com/goat-si/goat) | The app, server and `goat` CLI (MIT, fork of [T3 Code](https://github.com/pingdotgg/t3code)) |
-| [goat-releases](https://github.com/goat-si/goat-releases) | Binary release channel |
+<details>
+<summary>Looking for GOAT 1?</summary>
 
-Issues and ideas welcome in [goat/issues](https://github.com/goat-si/goat/issues) and [Discussions](https://github.com/goat-si/goat/discussions).
+[Source on `dev`](https://github.com/goat-si/goat/tree/dev) · [GOAT 1 releases](https://github.com/goat-si/goat-releases/releases) · [Import your threads](https://github.com/goat-si/goat/blob/goat2/docs/user-guides/moving-from-goat1.md)
+
+</details>
